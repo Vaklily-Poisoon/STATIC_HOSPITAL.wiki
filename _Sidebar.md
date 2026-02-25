@@ -2,8 +2,8 @@ A plan
 <img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/227ebfde-479e-4885-b367-338141bb0fb9" />
 
 
-**NOT CANNON**
+**CANNON**
 
 ______Description______
-This is the idea of the main charictor
+This is the main helper/villain
  
