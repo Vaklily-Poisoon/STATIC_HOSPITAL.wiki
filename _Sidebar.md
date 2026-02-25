@@ -1,5 +1,6 @@
 A plan
-![IMG_2194](https://github.com/user-attachments/assets/d3ec40a6-7ef7-4399-84e0-6f9f5eb9840c)
+<img width="2354" height="1572" alt="image" src="https://github.com/user-attachments/assets/227ebfde-479e-4885-b367-338141bb0fb9" />
+
 
 **NOT CANNON**
 
