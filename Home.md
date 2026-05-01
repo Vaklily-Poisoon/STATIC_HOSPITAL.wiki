@@ -1,6 +1,25 @@
-Welcome to the STATIC_HOSPITAL wiki!
+###Welcome to the STATIC_HOSPITAL wiki!
 
-A game that is made by like a few teens
-### A game inspired by poppy playtime i hope we get seen by poppy playtime
-## !!!! A STARTING CODE IS #GITHUB12 !!!!
-## Hope we see you soon
+Here we try to make a game and in the feuter even more games 
+
+##What it is about
+
+STATIC HOSPITAL (also knowed as SH) is a symple horror game made by 11 teens (i think) 
+
+##Why us 
+
+Cos we need monny and i am making my portfoilio ok >:[
+
+##Can you audition
+
+Yes, like who made this
+
+##Progeress
+
+[x]stared
+[x]idea
+[a]3d models
+[a]sfx
+[]advertice
+[]demo/beta
+[]full releice
