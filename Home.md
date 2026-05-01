@@ -1,4 +1,4 @@
-### Welcome to the STATIC_HOSPITAL wiki!
+# Welcome to the STATIC_HOSPITAL wiki!
 
 Here we try to make a game and in the future even more games 
 
